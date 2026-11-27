@@ -4,7 +4,7 @@ A friendly food ordering website where visitors can explore dishes and interact 
 
 **🔗 Live Demo:** [your-live-link-here](#)
 
-![Website preview](images/food-preview.png)
+
 
 ---
 
@@ -69,8 +69,8 @@ Design inspired by the [Sarab template by ThemeWagon](https://themewagon.github.
 
 **Samuel Akanji**
 - Email: samakanji06@gmail.com
-- Portfolio: [your-portfolio-link](#)
-- GitHub: [@your-username](https://github.com/your-username)
+- Portfolio: https://github.com/samakanji06-wq/
+- GitHub: (https://github.com/samakanji06-wq/)
 
 ---
 
