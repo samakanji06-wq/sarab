@@ -69,8 +69,8 @@ Design inspired by the [Sarab template by ThemeWagon](https://themewagon.github.
 
 **Samuel Akanji**
 - Email: samakanji06@gmail.com
-- Portfolio: https://github.com/samakanji06-wq/
-- GitHub: (https://github.com/samakanji06-wq/)
+- Portfolio: https://samakanji06-wq.github.io/personal-portfolio/
+- GitHub: https://github.com/samakanji06-wq/
 
 ---
 
