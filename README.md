@@ -2,7 +2,7 @@
 
 A friendly food ordering website where visitors can explore dishes and interact with a simple, approachable ordering interface. Built as a personal project to practise responsive layouts and frontend fundamentals.
 
-**🔗 Live Demo:** [your-live-link-here](#)
+**🔗 Live Demo:** https://samakanji06-wq.github.io/sarab/
 
 
 
